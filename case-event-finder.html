@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Event-Finder App Onboarding — Emily Armstrong</title>
+<meta name="description" content="Case study: a two-week sprint designing the onboarding flow for an event-finder mobile app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">EMILY <b>ARMSTRONG</b></a>
+    <button class="nav-toggle" aria-label="Menu">☰</button>
+    <div class="nav-links">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+      <a class="nav-cta" href="mailto:emkhana13@gmail.com">Let's talk</a>
+    </div>
+  </div>
+</nav>
+
+<div class="cs-hero">
+  <div class="wrap">
+    <a class="cs-back reveal" href="index.html#work">← Back to work</a>
+    <div class="cs-eyebrow reveal" style="margin-top:26px;">
+      <span class="num">/ 04</span><span class="dot"></span>
+      <span class="typ">Mobile · Onboarding</span>
+    </div>
+    <h1 class="reveal" data-delay="60">Event-finder app onboarding</h1>
+    <p class="lead reveal" data-delay="120">A focused two-week sprint designing the first-run experience from scratch, getting new users from first launch to a personalized assistant with as little friction as possible, working within the existing design system.</p>
+    <div class="cs-tags reveal" data-delay="160">
+      <span>Mobile</span><span>Onboarding</span><span>Rapid Sprint</span><span>Prototyping</span>
+    </div>
+
+    <div class="cs-carousel cc-portrait reveal" data-delay="200">
+      <div class="cc-track">
+        <div class="cc-slide is-active">
+          <img src="img/ef-welcome.png" alt="More Fun Now welcome screen — 'Welcome to More Fun Now' with a Get started button">
+        </div>
+        <div class="cc-slide">
+          <img src="img/ef-mood.png" alt="More Fun Now mood screen — the assistant asks what you're in the mood for">
+        </div>
+        <div class="cc-slide">
+          <img src="img/ef-completion.png" alt="More Fun Now completion screen — 'You're all set' with a Let's go button">
+        </div>
+      </div>
+      <button class="cc-arrow cc-prev" aria-label="Previous image">&#8249;</button>
+      <button class="cc-arrow cc-next" aria-label="Next image">&#8250;</button>
+      <div class="cc-dots">
+        <button class="cc-dot is-active" aria-label="Go to image 1"></button>
+        <button class="cc-dot" aria-label="Go to image 2"></button>
+        <button class="cc-dot" aria-label="Go to image 3"></button>
+      </div>
+    </div>
+
+    <div class="meta-strip reveal">
+      <div><div class="k">Role</div><div class="v">UX Designer</div></div>
+      <div><div class="k">Tools</div><div class="v">Figma</div></div>
+      <div><div class="k">Scope</div><div class="v">Onboarding flow</div></div>
+      <div><div class="k">Timeline</div><div class="v">Two-week sprint</div></div>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section class="block">
+    <div class="reveal">
+      <span class="eyebrow">Overview</span>
+      <p class="cs-overview">Over a two-week sprint I designed the onboarding flow for <b>More Fun Now</b> from the ground up. More Fun Now is an AI concierge that helps people find fun things to do in their city and adds plans straight to their calendar. There was no onboarding yet, so I built the flow from scratch while working within the design system already in place, keeping the new screens consistent with the rest of the product.</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="reveal">
+      <span class="eyebrow">The Constraint</span>
+      <h2>Two weeks, one flow</h2>
+      <p class="lead">A short timeline forced sharp prioritization. Rather than spread thin, I scoped the work to a single high-impact surface, onboarding, and split the sprint into a research-and-flows week and a design-and-prototype week.</p>
+    </div>
+    <div class="sprint-band">
+      <div class="sprint-week reveal">
+        <div class="wk">Week 01</div>
+        <h4>Research &amp; flows</h4>
+        <ul>
+          <li>Studied competitor onboarding patterns and best practices for first-run experiences.</li>
+          <li>Mapped the ideal new-user journey and identified where friction was most likely to appear.</li>
+          <li>Defined the target flow and the single primary action for each step.</li>
+        </ul>
+      </div>
+      <div class="sprint-week reveal" data-delay="100">
+        <div class="wk">Week 02</div>
+        <h4>Design &amp; prototype</h4>
+        <ul>
+          <li>Designed each onboarding screen and the transitions between them.</li>
+          <li>Built an interactive prototype to test the end-to-end flow.</li>
+          <li>Refined copy and pacing so value lands before any sign-up ask.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="reveal">
+      <span class="eyebrow">The Brief</span>
+      <h2>Problem &amp; solution</h2>
+    </div>
+    <div class="ps-grid">
+      <div class="ps-card reveal">
+        <h4>Problem</h4>
+        <p>There was no first-run experience. New users landed straight in a chat with no context, and were asked to create an account before they understood what the assistant could do. Without a guided introduction, people had no sense of the payoff on the other side of sign-up, and many abandoned before their first conversation.</p>
+      </div>
+      <div class="ps-card sol reveal" data-delay="100">
+        <h4>Solution</h4>
+        <p>A short, guided onboarding that leads with value: a clear welcome, a quick taste of the assistant figuring out what you're in the mood for, a lightweight neighborhood step that personalizes results, and a calendar connection, so the assistant is genuinely ready to plan before asking for commitment.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="reveal">
+      <span class="eyebrow">Framing</span>
+      <h2>Questions I worked through</h2>
+      <p class="lead">Before laying out screens, I framed the exploration around the open questions that would shape the flow.</p>
+    </div>
+    <ul class="dq-list reveal">
+      <li class="dq"><div class="term">Sequencing</div><div class="qd">What order minimizes friction while still capturing everything we need?</div></li>
+      <li class="dq"><div class="term">Skippability</div><div class="qd">Which screens are truly required versus deferrable to in-product moments?</div></li>
+      <li class="dq"><div class="term">Tone continuity</div><div class="qd">How does the visual and copy voice carry through from the invite gate to the first screen?</div></li>
+      <li class="dq"><div class="term">Branching</div><div class="qd">What happens when a user is invited via a collaborative plan link? (Deferred to a later milestone.)</div></li>
+    </ul>
+  </section>
+
+  <section class="block">
+    <div class="reveal">
+      <span class="eyebrow">Requirements</span>
+      <h2>What the flow needed to do</h2>
+      <p class="lead">Before designing, I defined a set of requirements to guide the flow, each aimed at moving users through onboarding as quickly as possible while still showcasing the AI integration.</p>
+    </div>
+    <ul class="q-list reveal">
+      <li><span class="qn">R1</span><span>Make it clear that users can choose their interests manually.</span></li>
+      <li><span class="qn">R2</span><span>Include an interactive, personified AI element that invites users to share details.</span></li>
+      <li><span class="qn">R3</span><span>Keep the AI collaborative and conversational throughout.</span></li>
+      <li><span class="qn">R4</span><span>No scrolling. Everything constrained to a single screen per step.</span></li>
+      <li><span class="qn">R5</span><span>Encourage users to share as many details as possible.</span></li>
+    </ul>
+  </section>
+
+  <section class="block">
+    <div class="reveal">
+      <span class="eyebrow">Project Organization</span>
+      <h2>Mapping the full flow</h2>
+      <p class="lead">I mapped the complete first-run journey end to end before designing: the full sequence of screens, how they connect, and which were required versus deferrable. The highlights below are a few of these screens.</p>
+    </div>
+    <ul class="screen-list reveal">
+      <li><span class="sln">01</span><span class="slt">Welcome</span><span class="sld">First screen after the invite gate, setting the tone with a brand moment and entry point.</span></li>
+      <li><span class="sln">02</span><span class="slt">Value Props</span><span class="sld">Three skippable screens explaining what makes More Fun Now worth using.</span></li>
+      <li><span class="sln">03</span><span class="slt">Name &amp; Avatar</span><span class="sld">Display name capture and avatar selection, required before collaborative planning.</span></li>
+      <li><span class="sln">04</span><span class="slt">Interests</span><span class="sld">Interest category selection to seed the recommender for day-one suggestions.</span></li>
+      <li><span class="sln">05</span><span class="slt">Neighborhoods</span><span class="sld">Geographic signal from a multi-select neighborhood picker for local relevance.</span></li>
+      <li><span class="sln">06</span><span class="slt">Ready</span><span class="sld">Completion moment where the app signs off and hands over to the first recommendation.</span></li>
+    </ul>
+  </section>
+
+  <section class="block">
+    <div class="reveal">
+      <span class="eyebrow">Selected Screens</span>
+      <h2>A few of the highlights</h2>
+      <p class="lead">These aren't every step in the onboarding. The full flow had more screens than made sense to show here, so these are a handful of the screens I was happiest with.</p>
+    </div>
+    <div class="flow-row">
+      <div class="flow-step reveal">
+        <div class="phone"><div class="screen"><img src="img/ef-welcome.png" alt="Welcome screen"></div></div>
+        <div class="step-cap"><div class="st">Welcome &amp; value</div></div>
+      </div>
+      <div class="flow-step reveal" data-delay="80">
+        <div class="phone"><div class="screen"><img src="img/ef-mood.png" alt="Mood screen"></div></div>
+        <div class="step-cap"><div class="st">What you're in the mood for</div></div>
+      </div>
+      <div class="flow-step reveal" data-delay="160">
+        <div class="phone"><div class="screen"><img src="img/ef-neighborhoods.png" alt="Neighborhoods screen"></div></div>
+        <div class="step-cap"><div class="st">Favorite neighborhoods</div></div>
+      </div>
+      <div class="flow-step reveal" data-delay="240">
+        <div class="phone"><div class="screen"><img src="img/ef-calendar.png" alt="Calendar screen"></div></div>
+        <div class="step-cap"><div class="st">Add plans to your calendar</div></div>
+      </div>
+      <div class="flow-step reveal" data-delay="320">
+        <div class="phone"><div class="screen"><img src="img/ef-completion.png" alt="Completion screen"></div></div>
+        <div class="step-cap"><div class="st">All set</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="reveal">
+      <span class="eyebrow">Prioritization</span>
+      <h2>Future Directions</h2>
+      <p class="lead">A two-week sprint is as much about what you don't build. To keep the flow fast and shippable, I parked everything that didn't serve the core "first launch to first saved event" path.</p>
+    </div>
+    <div class="ln-grid">
+      <div class="ln-col reveal">
+        <div class="h">Cut for the sprint</div>
+        <ul class="ln-list">
+          <li><span class="ix">01</span><span><b>Full account setup.</b> Deferred sign-up until after the user sees value.</span></li>
+          <li><span class="ix">02</span><span><b>Granular preferences.</b> One lightweight step instead of a long questionnaire.</span></li>
+          <li><span class="ix">03</span><span><b>Social &amp; sharing.</b> Out of scope for a first-run flow.</span></li>
+        </ul>
+      </div>
+      <div class="ln-col reveal" data-delay="100">
+        <div class="h">If I had more time</div>
+        <ul class="ln-list">
+          <li><span class="ix">01</span><span>Usability testing on the prototype with target users.</span></li>
+          <li><span class="ix">02</span><span>Add a returning user flow in addition to onboarding.</span></li>
+          <li><span class="ix">03</span><span>Location permissions for finding nearby events.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="reveal">
+      <span class="eyebrow">Reflection</span>
+      <h2>What the sprint taught me</h2>
+    </div>
+    <div class="impact reveal">
+      <div class="h">Takeaway</div>
+      <p>A tight timeline is a forcing function for clarity. By scoping to a single flow and defining one primary action per screen, the onboarding became something I could design, prototype, and pressure-test inside two weeks, and the constraint made the final flow simpler than a longer timeline likely would have.</p>
+    </div>
+  </section>
+
+</main>
+
+<section class="cs-next">
+  <div class="wrap">
+    <a href="case-family-portal.html">
+      <div>
+        <div class="lbl">Next project</div>
+        <h3>Family Portal for a Nonprofit Arts School</h3>
+      </div>
+      <span class="arr">→</span>
+    </a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <span>© 2026 Emily Armstrong</span>
+    <div class="footer-links">
+      <a href="mailto:emkhana13@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/emily-armstrong-72338b133/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+<script src="image-slot.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
